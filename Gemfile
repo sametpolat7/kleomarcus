@@ -6,7 +6,7 @@ gem "rails", "~> 8.1.2"
 gem "propshaft"
 
 # Use PostgreSQL as the database for development, test, and production
-gem "pg", "~> 1.5"
+gem "pg", "~> 1.7"
 
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", ">= 5.0"
@@ -27,7 +27,7 @@ gem "tailwindcss-rails"
 gem "pagy", "~> 9.0"
 
 # Locale data for Rails defaults (validation messages, dates, numbers) [https://github.com/svenfuchs/rails-i18n]
-gem "rails-i18n", "~> 8.0"
+gem "rails-i18n", "~> 8.1"
 
 # QR codes for the printable feedback poster [https://github.com/whomwah/rqrcode]
 gem "rqrcode", "~> 3.2"
@@ -60,7 +60,7 @@ group :development, :test do
   gem "debug", platforms: %i[ mri windows ], require: "debug/prelude"
 
   # Testing framework for Rails [https://rspec.info/]
-  gem "rspec-rails", "~> 8.0"
+  gem "rspec-rails", "~> 8.1"
 
   # Factory Bot for test data [https://github.com/thoughtbot/factory_bot_rails]
   gem "factory_bot_rails", "~> 6.4"
@@ -83,7 +83,7 @@ group :development do
   gem "rubocop-rails-omakase", require: false
 
   # Lint ERB or HTML files. [https://github.com/marcoroth/herb]
-  gem "herb", "~> 0.8", require: false
+  gem "herb", "~> 0.12", require: false
 end
 
 group :test do
